@@ -1,5 +1,5 @@
 import "./App.css";
-import ProductsView from "../pages/products";
+import ProductsView from "../pages/Products";
 
 function App() {
   return (
